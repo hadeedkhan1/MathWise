@@ -13,7 +13,7 @@ app.post('/translate', async (req, res) => {
     const { text } = req.body;
 
     // Replace 'YOUR_OPENAI_API_KEY' with your actual OpenAI API key
-    const OPENAI_API_KEY = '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';
+    const OPENAI_API_KEY = 'API_KEY';
 
     // Make a call to the OpenAI API
     const response = await axios.post(
