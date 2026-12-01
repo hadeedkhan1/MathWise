@@ -59,7 +59,7 @@ function toggleInput(inputType) {
         photoInputBtn.disabled = true;
     }
 }
-const OPENAI_API_KEY = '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'; // Replace with your actual API key
+const OPENAI_API_KEY = 'API_KEY';
 const GPT_API_URL = 'https://api.openai.com/v1/completions';
 
 async function solveMath(inputType) {
